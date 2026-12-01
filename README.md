@@ -355,34 +355,3 @@ BayesianML-Research/
 └── requirements.txt
 ```
 
-## References
-
-**PyMC Official Documentation:**
-
-https://www.pymc.io/projects/docs/en/stable/
-
-**PyMC GitHub Repository:**
-
-https://github.com/pymc-devs/pymc
-
-**Research Paper:**
-
-Abril-Pla, O., Andreani, V., Carroll, C., et al. (2023). PyMC: A Modern and Comprehensive Probabilistic Programming Framework in Python. PeerJ Computer Science, 9, e1516.
-
-https://doi.org/10.7717/peerj-cs.1516
-
-## Acknowledgements
-
-This project uses PyMC and ArviZ as open-source dependencies.
-
-The original PyMC framework is maintained by the PyMC development community. This repository is an independent research workspace and does not claim ownership of the underlying libraries.
-
-## Project Status
-
-**Status:** Initial research workspace.
-
-Independent Bayesian experiments, statistical diagnostics, comparative evaluations, and visualizations will be added as they are completed.
-
----
-
-*Exploring probabilistic machine learning through Bayesian inference and uncertainty quantification.*
